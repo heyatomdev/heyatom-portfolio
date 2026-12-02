@@ -60,6 +60,8 @@ Il bottone "Scarica il kit" punta a `public/brand/heyatom-brand-kit.zip`: dopo `
 
 Edizioni speciali (Pride, Halloween, Natale): disegnate in `brand/render.py`, date in `app/data/editions.ts`. `useMark()` sceglie la mano del giorno lato server; header, footer, home, hero di `/brand` e favicon la usano, quindi la mano non va mai scritta come `/favicon.svg` fisso nei componenti.
 
+La firma email sta in `brand/email-signature.html`: stili solo inline e colori a doppio uso (`#00a86b` / `#7a7f7a`), perché i client mail tolgono `<style>` e non tutti invertono il dark mode. L'anteprima chiaro/scuro è `brand/email-signature-preview.html` e va rigenerata se cambia la firma.
+
 ## Quando aggiorni il CV
 
 1. Testo in `cv/cv.html` (unica fonte; il PDF linkato dalla home è `public/assets/cv-tombolato.pdf`). Il CV lo legge anche il datore di lavoro attuale: niente che sembri freelance o secondo lavoro.
