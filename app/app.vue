@@ -34,7 +34,7 @@ useHead({
       image: `${site}/og.jpg`,
       email: 'mailto:hey@heyatom.dev',
       jobTitle: 'Full-stack developer',
-      sameAs: ['https://github.com/andreacw5', 'https://www.linkedin.com/in/atombolato'],
+      sameAs: ['https://github.com/andreacw96', 'https://www.linkedin.com/in/atombolato'],
     }),
   }],
 })

@@ -429,7 +429,7 @@ function untilt(e: PointerEvent) {
         <div class="actions">
           <a class="btn btn--primary" :href="`mailto:hey@heyatom.dev?subject=${t('home.close.subject')}`"><Icon name="mail" /> {{ t('home.close.mail') }}</a>
           <a class="btn btn--ghost" href="https://www.linkedin.com/in/atombolato"><Icon name="linkedin" /> LinkedIn</a>
-          <a class="btn btn--ghost" href="https://github.com/andreacw5"><Icon name="github" /> GitHub</a>
+          <a class="btn btn--ghost" href="https://github.com/andreacw96"><Icon name="github" /> GitHub</a>
         </div>
         <p class="aside">{{ t('home.close.recruiter') }}</p>
       </div>

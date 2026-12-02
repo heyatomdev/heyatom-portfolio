@@ -52,7 +52,7 @@ Una persona sola, non uno studio. "HeyAtom"/"atom" è il nome d'arte (mix nome+c
 - Volontariato Protezione Civile dal 2015: stesso blocco, `home.path.prociv*`.
 - Foto viaggi personali su FileHarbor (`travels` in `app/pages/index.vue`) usabili come materiale "persona".
 - CV PDF: `public/assets/cv-tombolato.pdf`.
-- Social: GitHub `andreacw5`, LinkedIn `atombolato`.
+- Social: GitHub `andreacw96`, LinkedIn `atombolato`.
 - **Assenti, non inventare:** testimonianze, loghi/nomi di clienti freelance, numeri di clienti, prezzi, certificazioni.
 
 ## Product Principles
